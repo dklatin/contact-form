@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 2px;
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    /* background: linear-gradient(135deg, #1d2671, #c33764); */
+    background-image: url("zatoon.jpg");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+}
+
+.contact-box {
+    width: 400px;
+    padding: 40px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    color: #fff;
+}
+
+.contact-box h2 {
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 30px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+    padding: 10px 35px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(58, 57, 57, 0.445);
+    outline: none;
+    color: #ffffff;
+    resize: none;
+}
+
+.input-box label {
+    position: absolute;
+    top: 50%;
+    left: 35px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    transition: 0.3s;
+    opacity: 0.7;
+}
+
+.textarea label {
+    top: 20px;
+}
+
+.input-box i {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+}
+
+.textarea i {
+    top: 20px;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label,
+.input-box textarea:focus ~ label,
+.input-box textarea:valid ~ label {
+    top: -8px;
+    font-size: 12px;
+    opacity: 1;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #fff;
+    color: #c33764;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f1f1f1;
+}
